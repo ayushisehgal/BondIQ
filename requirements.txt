@@ -1,0 +1,30 @@
+# Core Web & Validation
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.0.1
+httpx==0.28.1
+
+# Quantitative Finance & Scientific Computing
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+QuantLib==1.36
+matplotlib==3.9.4
+
+# Machine Learning & Explainability
+scikit-learn==1.6.0
+xgboost==2.1.3
+shap==0.46.0
+joblib==1.4.2
+
+# Database & Persistence
+SQLAlchemy==2.0.36
+psycopg[binary]==3.2.3
+alembic==1.14.0
+
+# Logging & Testing
+structlog==24.4.0
+pytest==8.3.4
+pytest-cov==6.0.0

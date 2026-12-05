@@ -1,0 +1,28 @@
+# Git, Python caches & local virtual environments
+.git
+.github
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+**/.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Frontend build caches & node_modules
+frontend/node_modules/
+frontend/dist/
+
+# Exclude local host-trained binaries and SQLite dev DBs so Docker builds clean Python 3.12 models
+artifacts/models/*
+!artifacts/.gitkeep
+artifacts/uncertainty/*
+artifacts/*.json
+data/synthetic/*.csv
+data/synthetic/*.json
+!data/synthetic/.gitkeep
+*.db
+*.sqlite
+.env

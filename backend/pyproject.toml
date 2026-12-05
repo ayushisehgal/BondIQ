@@ -1,0 +1,14 @@
+[project]
+name = "bondiq-backend"
+version = "0.1.0"
+description = "BondIQ — Intelligent Illiquid Asset Valuation & Uncertainty Engine"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --strict-markers"
+markers = [
+    "unit: fast unit tests without external dependencies",
+    "integration: integration tests requiring external services",
+]
